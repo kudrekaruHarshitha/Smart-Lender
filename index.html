@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Lender: Loan Approval Predictor</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>🏦 Smart Lender</h2>
+
+<p style="text-align:center;color:#f1f5f9;margin-bottom:20px;">
+AI Powered Loan Approval Prediction System
+</p>
+        <form id="predictionForm">
+            <label for="dependents">Number of Dependents:</label>
+            <input type="number" id="dependents" min="0" value="0" required>
+
+            <label for="education">Education Level:</label>
+            <select id="education" required>
+                <option value="0">Graduate</option>
+                <option value="1">Not Graduate</option>
+            </select>
+
+            <label for="self_employed">Self Employed?</label>
+            <select id="self_employed" required>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <label for="income">Annual Income ($):</label>
+            <input type="number" id="income" min="0" required>
+
+            <label for="loan_amount">Requested Loan Amount ($):</label>
+            <input type="number" id="loan_amount" min="0" required>
+
+            <label for="loan_term">Repayment Term (Years):</label>
+            <input type="number" id="loan_term" min="1" max="30" required>
+
+            <label for="cibil_score">CIBIL / Credit Score (300 - 900):</label>
+            <input type="number" id="cibil_score" min="300" max="900" required>
+
+            <label for="residential_assets">Residential Assets Value ($):</label>
+            <input type="number" id="residential_assets" min="0" value="0" required>
+
+            <label for="commercial_assets">Commercial Assets Value ($):</label>
+            <input type="number" id="commercial_assets" min="0" value="0" required>
+
+            <label for="luxury_assets">Luxury Assets Value ($):</label>
+            <input type="number" id="luxury_assets" min="0" value="0" required>
+
+            <label for="bank_assets">Liquid Bank Assets Value ($):</label>
+            <input type="number" id="bank_assets" min="0" value="0" required>
+
+            <button type="submit">Check Loan Eligibility</button>
+        </form>
+        <div id="result">
+            <div id="statusHeader"></div>
+            <div id="probabilityText"></div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
