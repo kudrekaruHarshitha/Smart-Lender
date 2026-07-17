@@ -6,8 +6,8 @@ import os
 app = Flask(__name__)
 
 # Load model and scaler
-MODEL_PATH = "models/loan_model.joblib"
-SCALER_PATH = "models/scaler.joblib"
+MODEL_PATH = "loan_model.joblib"
+SCALER_PATH = "scaler.joblib"
 
 if not os.path.exists(MODEL_PATH):
     print("Model file not found!")
